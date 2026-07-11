@@ -60,7 +60,10 @@ python -m PyInstaller --onefile --windowed --name FileKeywordFinder --hidden-imp
 ---
 
 ## 📸 截图 / Screenshots
+
 ![Uploading QQ20260711-205157.jpg…]()
+
+
 
 <img width="784" height="587" alt="QQ20260711-205151" src="https://github.com/user-attachments/assets/983cd5f4-befe-4ecc-9904-6df1ef052ba1" />
 
