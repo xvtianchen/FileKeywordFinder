@@ -61,11 +61,11 @@ python -m PyInstaller --onefile --windowed --name FileKeywordFinder --hidden-imp
 
 ## 📸 截图 / Screenshots
 
-<img width="784" height="587" alt="wwww" src="https://github.com/user-attachments/assets/051f9f96-abcb-4933-a156-cfe95260afed" />
+
+<img width="1154" height="767" alt="文件筛选-2" src="https://github.com/user-attachments/assets/1a225f00-4f12-4018-b7f3-dd357a993c02" />
+<img width="1154" height="767" alt="文件筛选-1" src="https://github.com/user-attachments/assets/91b24dbc-41a5-4c1a-8880-3b22f08ed183" />
 
 
-
-<img width="784" height="587" alt="QQ20260711-205151" src="https://github.com/user-attachments/assets/983cd5f4-befe-4ecc-9904-6df1ef052ba1" />
 
 
 ---
